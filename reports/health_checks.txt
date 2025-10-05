@@ -1,0 +1,14 @@
+PyOps Health Checks Report
+Overall: WARN
+Total checks: 6
+Failed checks: 2
+
+HTTP checks:
+  https://shop.example.com/health | status=200 | ok=True | HTTP OK
+  https://shop.example.com/api/status | status=200 | ok=True | HTTP OK
+  https://pay.example.com/health | status=503 | ok=False | HTTP not OK
+
+Port checks:
+  db.internal:5432 | ok=True | Port open
+  cache.internal:6379 | ok=True | Port open
+  legacy.internal:3306 | ok=False | Port closed

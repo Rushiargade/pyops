@@ -1,0 +1,4 @@
+PyOps Log Summary
+Log file: data/sample_logs/app.log
+Error-like lines: 1
+Slow lines (>= 200ms): 1

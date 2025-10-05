@@ -1,0 +1,6 @@
+PyOps Safe Log Summary
+Log file: data/sample_logs/app_bad.log
+Total lines: 5
+Error-like lines: 1
+Slow lines (>= 200ms): 1
+Malformed lines skipped: 2

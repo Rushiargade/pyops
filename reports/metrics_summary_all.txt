@@ -1,0 +1,5 @@
+PyOps Metrics Summary
+Total lines: 5
+Errors: 1
+Slow (>= 200ms): 1
+Error rate (%): 20.0

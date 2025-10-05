@@ -1,0 +1,11 @@
+PyOps Alerts Summary
+Log file: data/sample_logs/app.log
+Totals: lines=5 | errors=1 | slow=1
+Error rate (%): 20.0
+Health-check failures: 2
+Thresholds: error<1.0%, slow<=0, checks<=0
+FINAL LABEL: ALERT
+Reasons:
+  - Error rate 20.0% >= limit 1.0%
+  - Slow requests 1 > limit 0
+  - Health-check failures 2 > limit 0

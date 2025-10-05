@@ -1,0 +1,10 @@
+PyOps Metrics Summary
+Log file: data/sample_logs/app.log
+Total lines: 5
+Status distribution: {'2xx': 4, '5xx': 1}
+Latency buckets: {'<100': 4, '100-199': 0, '>=200': 1}
+Average latency by endpoint: {'/health': 12.0, '/api/products': 41.5, '/api/cart': 210.0, '/api/checkout': 3.0}
+Top slow endpoints by average latency:
+  1) /api/cart -> 210.0 ms
+  2) /api/products -> 41.5 ms
+  3) /health -> 12.0 ms
